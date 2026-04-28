@@ -1,0 +1,86 @@
+{
+  "_note": "FAKE RESUME — this profile uses fictional candidate data (Alexandra M. Vargas) for product demonstration purposes only. Not a real person.",
+  "name": "Alexandra M. Vargas",
+  "headline": "Senior Product Manager — AI Platform | Agentic Workflows | Enterprise SaaS",
+  "location": "San Francisco, CA",
+  "years_experience": 8,
+  "target_titles": [
+    "Senior AI Product Manager",
+    "Senior Product Manager AI/ML",
+    "Senior Product Manager LLM",
+    "Senior Product Manager Platform AI",
+    "Staff Product Manager AI",
+    "Principal Product Manager AI",
+    "AI Product Lead",
+    "Senior Product Manager Agentic",
+    "Senior Product Manager Enterprise AI",
+    "Product Manager",
+    "Senior Product Manager"
+  ],
+  "target_seniority": ["Senior", "Staff", "Principal", "Lead"],
+  "ai_ml_skills": [
+    "LLM integration",
+    "agentic workflows",
+    "RAG pipelines",
+    "prompt engineering",
+    "model evaluation",
+    "multi-model orchestration",
+    "natural language query engines"
+  ],
+  "pm_skills": [
+    "roadmapping",
+    "OKRs",
+    "user research",
+    "A/B testing",
+    "go-to-market strategy",
+    "pricing",
+    "cross-functional leadership",
+    "stakeholder management",
+    "executive communication",
+    "mentorship"
+  ],
+  "domains": [
+    "enterprise software",
+    "B2B SaaS",
+    "AI platform",
+    "data analytics",
+    "developer platforms",
+    "healthcare",
+    "telehealth",
+    "real-time data pipelines"
+  ],
+  "technical_skills": [
+    "Python", "SQL", "REST APIs", "Figma", "Mixpanel", "Amplitude", "JIRA", "Confluence"
+  ],
+  "key_experience": [
+    "Led end-to-end development of an agentic AI workflow platform at Nexora Technologies, growing from beta to 120K active enterprise users in 18 months",
+    "Defined and shipped a multi-model orchestration feature at Nexora that reduced task completion time by 55% and became the #1 requested capability on the roadmap",
+    "Launched a natural language query engine at Nexora, increasing user retention by 38% and reducing churn by 22%",
+    "Drove $18M in incremental ARR by launching a tiered enterprise licensing model with usage-based pricing",
+    "Managed a team of 3 associate PMs and mentored 5 engineers into leadership roles at Nexora",
+    "Owned the core analytics dashboard at CloudMetrics serving 500+ enterprise clients; shipped 4 major releases per year on time and under budget",
+    "Defined product strategy for a real-time event streaming pipeline at CloudMetrics, reducing data latency from 15 minutes to under 30 seconds",
+    "Ran 60+ user interviews and usability tests at CloudMetrics, leading to a redesigned onboarding flow that improved activation by 47%",
+    "Established CloudMetrics' first product OKR framework, adopted org-wide across 6 product lines",
+    "Launched a patient-facing iOS/Android application at Stratus Health from zero to 85K downloads in year one",
+    "Built and maintained the product backlog for an ML-powered appointment scheduling tool at Stratus Health",
+    "Achieved HIPAA compliance for a new telehealth module at Stratus Health, coordinating across legal, security, and engineering",
+    "Speaker — ProductCon 2023: 'Building Trust in AI-Powered Products'",
+    "Forbes 30 Under 30 — Enterprise Technology, 2022",
+    "Certified Scrum Product Owner (CSPO), Scrum Alliance, 2021",
+    "Google Professional Data Engineer Certification, 2020"
+  ],
+  "education": [
+    "M.S. Computer Science — Stanford University, Concentration: Human-Computer Interaction (2017)",
+    "B.S. Business Administration — UC Berkeley, Minor: Statistics, Magna Cum Laude (2015)"
+  ],
+  "languages": ["English (fluent)"],
+  "target_company_types": [
+    "AI-first tech companies",
+    "enterprise software companies",
+    "developer tool companies",
+    "cloud platform companies",
+    "B2B SaaS companies"
+  ],
+  "ideal_role_description": "A Senior or Staff AI Product Manager role at a tech company where I own end-to-end product strategy for LLM-powered, agentic, or RAG-based products. Ideal scope: enterprise or developer-facing platform, cross-functional ownership with engineering and data science, and a company actively investing in AI capabilities."
+}
